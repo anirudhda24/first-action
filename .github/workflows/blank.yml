@@ -1,0 +1,10 @@
+name: FirstWorkFlow
+on: workflow_dispatch
+jobs:
+  first_job: 
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Print Message
+        run: echo "Hello World, This is for MERN Stack"
+      - name: Print Bye
+        run: echo "Bye World, We are done with MERN Stack"
